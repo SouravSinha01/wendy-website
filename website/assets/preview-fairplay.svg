@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="system-ui,sans-serif">
+  <rect width="480" height="300" rx="16" fill="#292b30"/>
+  <path d="M0 44h480" stroke="#1c1e22"/>
+  <g fill="#f2f3f5" font-weight="700"><text x="20" y="29" font-size="16">#  song-requests</text><text x="56" y="76" font-size="15">Miss Wendy</text></g>
+  <circle cx="32" cy="71" r="14" fill="#573d78"/><path d="M31 75v-9l6-2v9m-6 2c-4-3-6 3-2 3 2 0 2-2 2-3m6-2c-3-2-5 2-2 3 2 0 2-2 2-3" fill="none" stroke="#ffe1fa" stroke-width="1.5"/>
+  <rect x="153" y="62" width="29" height="16" rx="4" fill="#4c50ae"/><text x="158" y="74" fill="white" font-size="9" font-weight="700">APP</text>
+  <rect x="56" y="93" width="400" height="180" rx="9" fill="#212328"/>
+  <text x="76" y="123" fill="#f2f3f5" font-size="17" font-weight="700">Up Next</text>
+  <rect x="338" y="104" width="97" height="25" rx="6" fill="#453559"/><text x="349" y="122" fill="#edd9ff" font-size="13" font-weight="700">Fair Play on</text>
+  <path d="M76 142h358m-358 39h358m-358 39h358" stroke="#3f4149"/>
+  <g font-size="15" font-weight="650" fill="#f2f3f5"><text x="103" y="166">Blue Hour</text><text x="103" y="205">Night Drive</text><text x="103" y="244">Morning Light</text></g>
+  <g font-size="14" fill="#cec2e8"><text x="78" y="166">1.</text><text x="78" y="205">2.</text><text x="78" y="244">3.</text><text x="434" y="166" text-anchor="end">Maya</text><text x="434" y="205" text-anchor="end">Rin</text><text x="434" y="244" text-anchor="end">Maya</text></g>
+</svg>

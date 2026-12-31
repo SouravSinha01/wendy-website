@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2eef8">
+  <meta name="description" content="Listen together in Discord with Miss Wendy. Share a queue, take turns with Fair Play, discover mixes, save playlists, and collect cards without a paid subscription.">
+  <title>Miss Wendy | Discord Music Bot</title>
+  <link rel="icon" href="assets/wendy.webp" type="image/webp">
+  <script src="theme.js?v=light-default"></script>
+  <link rel="stylesheet" href="style.css?v=vinyl-match">
+  <script src="cursor-glow.js" defer></script>
+  <script src="sleeve.js?v=vinyl-loop" defer></script>
+  <script src="feature-tour.js?v=autoplay" defer></script>
+  <script src="vinyl-match.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+    <symbol id="note" viewBox="0 0 24 24"><path d="M10 17V6l10-2v11M10 17a3 2 0 1 1-6 0 3 2 0 0 1 6 0Zm10-2a3 2 0 1 1-6 0 3 2 0 0 1 6 0Z"/></symbol>
+  </svg>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#top"><img src="assets/wendy.webp" width="36" height="36" alt="">Miss Wendy</a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="commands.html">Commands</a>
+        <a href="#setup">Setup</a>
+        <a href="about.html">About</a>
+        <a href="https://discord.gg/6yRpW7e3dS">Support<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+      <div class="nav-actions"><a class="button button-quiet nav-invite" href="https://discord.com/api/oauth2/authorize?client_id=724135554966355968&amp;permissions=2184564032&amp;scope=bot%20applications.commands">Add to Discord<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></div>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Your server.<br><span>Everyone's music.</span></h1>
+        <p>Build a shared queue, take turns picking songs, and find something new to play in Discord. Wendy was built so the good features wouldn't need a paid subscription.</p>
+        <div class="actions">
+          <a class="button button-primary" href="https://discord.com/api/oauth2/authorize?client_id=724135554966355968&amp;permissions=2184564032&amp;scope=bot%20applications.commands">Add to Discord<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          <a class="text-link" href="#features">Explore features<svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+          <a class="text-link" href="about.html">Why I built Wendy<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <figure class="sleeve">
+        <div class="record" aria-hidden="true"></div>
+        <img class="portrait" src="assets/wendy.webp" width="680" height="680" alt="Miss Wendy holding a microphone">
+        <figcaption><svg class="icon" aria-hidden="true"><use href="#note"/></svg><span>Miss Wendy <small>Discord music bot</small></span></figcaption>
+      </figure>
+    </section>
+
+    <section class="features" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Built for listening together</h2>
+      <div class="feature-tour">
+        <div class="tour-head">
+          <p>Discord previews with sample data</p>
+          <div class="tour-arrows" hidden>
+            <button class="tour-autoplay" type="button" aria-controls="feature-slides">Pause autoplay</button>
+            <button type="button" data-step="-1" aria-label="Previous feature" aria-controls="feature-slides"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button type="button" data-step="1" aria-label="Next feature" aria-controls="feature-slides"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+        <div class="tour-picks" role="group" aria-label="Choose a feature" hidden>
+          <button type="button" aria-controls="feature-fairplay" aria-pressed="true">Fair Play</button>
+          <button type="button" aria-controls="feature-requests" aria-pressed="false">Requests</button>
+          <button type="button" aria-controls="feature-mixes" aria-pressed="false">AI mixes</button>
+          <button type="button" aria-controls="feature-playlists" aria-pressed="false">Playlists</button>
+          <button type="button" aria-controls="feature-cards" aria-pressed="false">Cards</button>
+        </div>
+        <div class="tour-track" id="feature-slides" tabindex="0" role="region" aria-label="Feature previews">
+          <article class="tour-slide" id="feature-fairplay">
+            <div><h3>Give everyone a turn</h3><p>Turn on Fair Play. Wendy plays one pick from Maya, then one from Rin, before coming back to Maya. Each person's picks stay in their original order.</p></div>
+            <img src="assets/preview-fairplay.svg" width="480" height="300" alt="Discord queue preview: Blue Hour by Maya, Night Drive by Rin, then Morning Light by Maya, with Fair Play active." loading="lazy">
+          </article>
+          <article class="tour-slide" id="feature-requests">
+            <div><h3>One channel for requests</h3><p>See what's playing in a dedicated text channel. Use <strong>Add a track</strong> to request a song, or manage playback without leaving the channel.</p></div>
+            <img src="assets/preview-requests.svg" width="480" height="300" alt="Discord request-channel preview showing Now Playing and the Pause, Skip, Shuffle, Loop, Save to Playlist, and Add a track controls." loading="lazy">
+          </article>
+          <article class="tour-slide" id="feature-mixes">
+            <div><h3>Find your next mix</h3><p>Pick a mood preset or describe an AI mix. Review the proposed track order before confirming, then Wendy verifies and queues the tracks.</p></div>
+            <img src="assets/preview-mixes.svg" width="480" height="300" alt="Discord AI mix preview with a planned sequence, mood and energy, and confirm and cancel controls." loading="lazy">
+          </article>
+          <article class="tour-slide" id="feature-playlists">
+            <div><h3>Keep a good queue</h3><p>Save the upcoming queue under a playlist name. Load it for another session, or make a playlist public so others can load it too.</p></div>
+            <img src="assets/preview-playlists.svg" width="480" height="300" alt="Example of a Discord playlist save confirmation: Queue saved as Friday Session, five tracks." loading="lazy">
+          </article>
+          <article class="tour-slide" id="feature-cards">
+            <div><h3>Collect while you listen</h3><p>When a card drops, join the voice channel to claim it. View your collection across servers and trade eligible cards with other listeners.</p></div>
+            <img src="assets/preview-cards.svg" width="480" height="300" alt="Discord Card Drop preview with three unrevealed cards and a Grab Card button for each." loading="lazy">
+          </article>
+        </div>
+        <p class="tour-status" role="status" hidden></p>
+      </div>
+    </section>
+
+    <section class="access-note" aria-labelledby="access-title">
+      <h2 id="access-title">No paid subscription</h2>
+      <p>Shared playback, Fair Play, playlists, mixes, and cards don't require payment. Base limits apply, and a Top.gg vote unlocks extras such as higher queue and playlist limits and the option to start an interrupt vote.</p>
+    </section>
+    <section class="setup" id="setup" aria-labelledby="setup-title">
+      <div>
+        <h2 id="setup-title">Set up your first session</h2>
+        <p>Get Wendy into your voice channel and start taking requests.</p>
+        <a class="text-link" href="commands.html">Read the command reference<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <ol>
+        <li><strong>Invite Miss Wendy.</strong> Pick a server where you can add apps and review the requested permissions.</li>
+        <li><strong>Join a voice channel.</strong> Request a song by name or link to start listening.</li>
+        <li><strong>Give requests a home.</strong> A server admin can set up a dedicated channel with playback controls.</li>
+      </ol>
+    </section>
+    <section class="support" aria-labelledby="support-title">
+      <div><h2 id="support-title">Need a hand?</h2><p>Ask a question or report an issue in Wendy's Discord server.</p></div>
+      <a class="button button-quiet" href="https://discord.gg/6yRpW7e3dS">Join the support server<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+    </section>
+    <details class="vinyl-game" id="vinyl-match" hidden>
+      <summary><svg class="icon" aria-hidden="true"><use href="#note"/></svg> Play Vinyl Match</summary>
+      <div class="vinyl-game-content">
+        <p>Flip two records to find a pair. Find all four pairs in as few turns as you can.</p>
+        <div class="vinyl-board" role="group" aria-label="Vinyl Match board"></div>
+        <div class="vinyl-game-footer">
+          <p class="vinyl-status" role="status"></p>
+          <button class="button button-quiet vinyl-reset" type="button">New game</button>
+        </div>
+      </div>
+    </details>
+  </main>
+  <footer class="wrap footer"><a href="#top" class="brand">&copy; 2026 Miss Wendy</a><a href="https://top.gg/bot/724135554966355968">Find Wendy on Top.gg<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a></footer>
+</body>
+</html>

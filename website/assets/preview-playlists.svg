@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="system-ui,sans-serif">
+  <rect width="480" height="300" rx="16" fill="#292b30"/><path d="M0 44h480" stroke="#1c1e22"/>
+  <g fill="#f2f3f5" font-weight="700"><text x="20" y="29" font-size="16">#  music</text><text x="56" y="148" font-size="15">Miss Wendy</text></g>
+  <circle cx="32" cy="143" r="14" fill="#573d78"/><path d="M31 147v-9l6-2v9m-6 2c-4-3-6 3-2 3 2 0 2-2 2-3m6-2c-3-2-5 2-2 3 2 0 2-2 2-3" fill="none" stroke="#ffe1fa" stroke-width="1.5"/>
+  <rect x="153" y="134" width="29" height="16" rx="4" fill="#4c50ae"/><text x="158" y="146" fill="white" font-size="9" font-weight="700">APP</text>
+  <rect x="56" y="73" width="335" height="35" rx="6" fill="#39323f"/><text x="69" y="96" fill="#ebd8ff" font-family="monospace" font-size="14">/playlist-save name:Friday Session</text>
+  <rect x="56" y="165" width="400" height="81" rx="9" fill="#212328"/>
+  <circle cx="83" cy="204" r="11" fill="#226947"/><path d="m78 204 3 3 6-6" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <text x="104" y="210" fill="#f2f3f5" font-size="15" font-weight="700">Queue saved as Friday Session (5 tracks).</text>
+</svg>

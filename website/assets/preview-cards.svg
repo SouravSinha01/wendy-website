@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="system-ui,sans-serif">
+  <rect width="480" height="300" rx="16" fill="#292b30"/><path d="M0 44h480" stroke="#1c1e22"/>
+  <g fill="#f2f3f5" font-weight="700"><text x="20" y="29" font-size="16">#  song-requests</text><text x="56" y="76" font-size="15">Miss Wendy</text></g>
+  <circle cx="32" cy="71" r="14" fill="#573d78"/><path d="M31 75v-9l6-2v9m-6 2c-4-3-6 3-2 3 2 0 2-2 2-3m6-2c-3-2-5 2-2 3 2 0 2-2 2-3" fill="none" stroke="#ffe1fa" stroke-width="1.5"/>
+  <rect x="153" y="62" width="29" height="16" rx="4" fill="#4c50ae"/><text x="158" y="74" fill="white" font-size="9" font-weight="700">APP</text>
+  <rect x="56" y="93" width="400" height="149" rx="9" fill="#212328"/>
+  <text x="76" y="120" fill="#f2f3f5" font-size="17" font-weight="700">Card Drop!</text>
+  <g fill="#d8d9df" font-size="14"><text x="76" y="143">3 cards just dropped.</text><text x="76" y="163">You must be in the voice channel to claim.</text></g>
+  <path d="M76 176h358" stroke="#3f4149"/>
+  <g fill="#f2f3f5" font-size="14" font-weight="700"><text x="76" y="201">Card 1</text><text x="202" y="201">Card 2</text><text x="331" y="201">Card 3</text></g>
+  <g fill="#cec2e8" font-size="13"><text x="76" y="221">??? / Rare</text><text x="202" y="221">??? / Common</text><text x="331" y="221">??? / Epic</text></g>
+  <g fill="#4c50ae"><rect x="56" y="251" width="114" height="31" rx="5"/><rect x="180" y="251" width="114" height="31" rx="5"/><rect x="304" y="251" width="114" height="31" rx="5"/></g>
+  <g fill="white" font-size="13" font-weight="600"><text x="74" y="271">Grab Card 1</text><text x="198" y="271">Grab Card 2</text><text x="322" y="271">Grab Card 3</text></g>
+</svg>

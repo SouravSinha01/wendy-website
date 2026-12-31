@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="system-ui,sans-serif">
+  <rect width="480" height="300" rx="16" fill="#292b30"/><path d="M0 44h480" stroke="#1c1e22"/>
+  <g fill="#f2f3f5" font-weight="700"><text x="20" y="29" font-size="16">#  music</text><text x="56" y="76" font-size="15">Miss Wendy</text></g>
+  <circle cx="32" cy="71" r="14" fill="#573d78"/><path d="M31 75v-9l6-2v9m-6 2c-4-3-6 3-2 3 2 0 2-2 2-3m6-2c-3-2-5 2-2 3 2 0 2-2 2-3" fill="none" stroke="#ffe1fa" stroke-width="1.5"/>
+  <rect x="153" y="62" width="29" height="16" rx="4" fill="#4c50ae"/><text x="158" y="74" fill="white" font-size="9" font-weight="700">APP</text>
+  <rect x="56" y="93" width="400" height="148" rx="9" fill="#212328"/>
+  <g fill="#f2f3f5" font-weight="700"><text x="76" y="120" font-size="17">AI Mix: Late-Night Jazz</text><text x="76" y="148" font-size="14">Planned Sequence</text></g>
+  <g fill="#d8d9df" font-size="14"><text x="76" y="172">01  Window Seat</text><text x="76" y="192">02  Soft Focus</text><text x="76" y="212">03  After Hours</text></g>
+  <g fill="#cec2e8" font-size="14"><text x="310" y="172">Mood: Chill</text><text x="310" y="192">Energy: Low</text></g>
+  <rect x="56" y="251" width="46" height="31" rx="5" fill="#226947"/><rect x="110" y="251" width="46" height="31" rx="5" fill="#41434d"/>
+  <path d="m71 267 5 5 9-11m40 0 11 11m0-11-11 11" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

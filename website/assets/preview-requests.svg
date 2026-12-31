@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="system-ui,sans-serif">
+  <rect width="480" height="300" rx="16" fill="#292b30"/><path d="M0 44h480" stroke="#1c1e22"/>
+  <g fill="#f2f3f5" font-weight="700"><text x="20" y="29" font-size="16">#  song-requests</text><text x="56" y="76" font-size="15">Miss Wendy</text></g>
+  <circle cx="32" cy="71" r="14" fill="#573d78"/><path d="M31 75v-9l6-2v9m-6 2c-4-3-6 3-2 3 2 0 2-2 2-3m6-2c-3-2-5 2-2 3 2 0 2-2 2-3" fill="none" stroke="#ffe1fa" stroke-width="1.5"/>
+  <rect x="153" y="62" width="29" height="16" rx="4" fill="#4c50ae"/><text x="158" y="74" fill="white" font-size="9" font-weight="700">APP</text>
+  <rect x="56" y="93" width="400" height="124" rx="9" fill="#212328"/>
+  <g fill="#f2f3f5" font-weight="700"><text x="76" y="120" font-size="17">Now Playing</text><text x="76" y="143" font-size="15">Blue Hour</text></g>
+  <rect x="76" y="154" width="357" height="6" rx="3" fill="#41434d"/><rect x="76" y="154" width="104" height="6" rx="3" fill="#b79ae1"/>
+  <text x="76" y="189" fill="#d8d9df" font-size="14">Up Next: Night Drive, Morning Light</text>
+  <g fill="#41434d"><rect x="132" y="226" width="65" height="27" rx="5"/><rect x="205" y="226" width="83" height="27" rx="5"/><rect x="56" y="260" width="82" height="27" rx="5"/></g>
+  <rect x="56" y="226" width="68" height="27" rx="5" fill="#4c50ae"/><rect x="146" y="260" width="126" height="27" rx="5" fill="#a12e42"/><rect x="280" y="260" width="103" height="27" rx="5" fill="#226947"/>
+  <g fill="white" font-size="13" font-weight="600"><text x="70" y="244">Pause</text><text x="147" y="244">Skip</text><text x="220" y="244">Shuffle</text><text x="68" y="278">Loop: Off</text><text x="158" y="278">Save to Playlist</text><text x="293" y="278">Add a track</text></g>
+</svg>
